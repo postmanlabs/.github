@@ -8,7 +8,7 @@ _Manage all of your APIs in Postman, with the industry's most complete API platf
 
 # Welcome to Postman 🚀
 
-Postman has always believed in open dialogue with our community; we continuously make improvements and add new features based on feedback from our community of more than 17 million developers. We are transparent with our roadmaps, we constantly communicate our issues, and we support all major API specifications. That's the Postman [open philosophy](https://www.postman.com/company/open-philosophy/).
+Postman has always believed in open dialogue with our community; we continuously make improvements and add new features based on feedback from our community of more than 17 million developers. We are transparent with our roadmaps, we constantly communicate our issues, and we support all major API specifications. That's the Postman [open philosophy](https://blog.postman.com/the-postman-open-source-philosophy).
 
 ### The community
 To get involved with our community, please make sure you are familiar with our [Code of Conduct](https://www.postman.com/legal/community-code-of-conduct/) and join our [community forum](https://community.postman.com/). You can also get breaking news about new features and activities [on Twitter](https://twitter.com/getpostman). Feel free to drop by and say hello. 
