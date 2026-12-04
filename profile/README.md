@@ -3,7 +3,7 @@ _Manage all of your APIs in Postman, with the industry's most complete API platf
 [![Twitter](https://img.shields.io/badge/Twitter-%40getpostman-orange)](https://twitter.com/getpostman)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%40postman--platform-orange)](https://www.linkedin.com/company/postman-platform)
 [![YouTube](https://img.shields.io/badge/YouTube-%40postman-orange)](https://www.youtube.com/c/postman)
-[![Twitch](https://img.shields.io/badge/Twitch-%40getpostman-orange)](https://www.twitch.tv/getpostman)
+[![Twitch](https://img.shields.io/badge/Dev.to-%40getpostman-orange)](https://dev.to/postman)
 
 
 # The Leading AI Platform for API Engineering
