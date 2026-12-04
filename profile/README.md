@@ -22,11 +22,11 @@ _“@postman I need to update the Billing API to change Total to be decimal. Wha
 
 **Simulation:** Instanciate mock servers into an ephemeral environment that stands in for the services your app depends on, such as a cart, a payment API, or a notification service. You or your coding agent can develop and test against the whole dependency set at once, whether locally, in CI, or from a deployed mock server, ensuring everything performs at agentic scale.
 
-_"@postman look at intent.md and create a plan to implement and test the solution. I want to simulate API load and confirm response rates as outlined in intent.md without touching production data or system."
+_“@postman look at intent.md and create a plan to implement and test the solution. I want to simulate API load and confirm response rates as outlined in intent.md without touching production data or system.”_
 
 **Verification:** Utilize openAPI specs, generate documentation, test coverage, and establish monitors and Insights which can be used as evidence for agentic verification loops to ensure  API drift is caught before it reaches production.
 
-_"@postman build a verification loop, based on design.md, for the appointment check-in flow."_
+_“@postman build a verification loop, based on design.md, for the appointment check-in flow.”_
 
 **Security:** Security and governance runs across all of it. Secrets stay in secure vaults, [Postman Passport](https://www.postman.com/lp/passport-by-postman) gives agents a scoped, revocable credential reference instead of a real key, so every call is attributed and access can be cut off in seconds. And [Fabric Gateway](https://fabricgateway.ai/) allows developers and AI agents to call approved APIs without exposing the secrets behind them.
 
